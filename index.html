@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            height: 100%;
+            overflow: hidden;
+            font-family: 'Arial Black', sans-serif;
+        }
+
+        .text-portrait {
+            font-weight: 900;
+            font-size: 8px; /* Slightly smaller for better detail on mobile */
+            line-height: 9px;
+            text-align: justify;
+            height: 100vh;
+            width: 100vw;
+            
+            /* Make sure 'myeverlove.JPG' is in the same folder as this file! */
+            background: url('myeverlove.JPG') no-repeat center;
+            background-size: cover;
+            
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Styling for the Button Container */
+        .button-container {
+            position: absolute;
+            bottom: 40px; /* Moves it up from the very bottom */
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            z-index: 10; /* Keeps it above the text */
+        }
+
+        /* Styling for the Link/Button */
+        .romantic-link {
+            padding: 12px 25px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-decoration: none;
+            border: 1px solid white;
+            border-radius: 50px;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px); /* Makes it look premium */
+        }
+
+        .romantic-link:hover {
+            background: white;
+            color: black;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="text-portrait" id="text"></div>
+
+    <div class="button-container">
+        <a href="https://digibouquet.vercel.app/bouquet/198bbd90-24fe-467b-b87d-73c7524e4a0c" class="romantic-link">
+            Click for a surprise ❤️
+        </a>
+    </div>
+
+    <script>
+        const sentence = "my love, my baby, my little cutie pie, my warmth, my future. ";
+        document.getElementById('text').innerText = sentence.repeat(15000);
+    </script>
+
+</body>
+</html>
